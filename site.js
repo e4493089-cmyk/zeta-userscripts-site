@@ -55,7 +55,7 @@ function platformInstallMeta(platform=getPlatform()){
     return {
       manager:'Userscripts',
       managerUrl:ZETA.userscripts,
-      primary:'.user.js 다운로드',
+      primary:'다운로드',
       downloadFirst:true,
       badge:'Safari · Userscripts 사용',
       summary:'iPhone/iPad는 Safari + Userscripts를 사용하세요. 받은 .user.js 파일을 앱에 지정된 폴더에 넣고, Safari 확장의 기타 웹사이트 권한을 허용합니다.',
@@ -70,7 +70,7 @@ function platformInstallMeta(platform=getPlatform()){
   return {
     manager:'Tampermonkey',
     managerUrl:ZETA.tampermonkey,
-    primary:'Tampermonkey로 설치',
+    primary:'설치',
     downloadFirst:false,
     badge:'Tampermonkey 추천',
     summary:'설치 버튼을 누르면 Tampermonkey 설치 화면이 열립니다.',
@@ -168,7 +168,15 @@ function renderScriptActions(root=document){
     const meta=platformInstallMeta();
     box.innerHTML='';
     const primary=document.createElement(meta.downloadFirst?'button':'a');
-    primary.className=`btn btn-primary${compact?' btn-sm':''}`;primary.textContent=meta.primary;
+    primary.className=`btn btn-primary${compact?' btn-sm':''}`;
+    const svgNS='http://www.w3.org/2000/svg';
+    const icon=document.createElementNS(svgNS,'svg');
+    for(const [key,value] of Object.entries({viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'1.7','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',class:'btn-icon'}))icon.setAttribute(key,value);
+    const path=document.createElementNS(svgNS,'path');
+    path.setAttribute('d',meta.downloadFirst?'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4':'M12 5v14M5 12h14');
+    icon.appendChild(path);
+    primary.append(icon,document.createTextNode(meta.primary));
+    primary.setAttribute('aria-label',name+' '+meta.primary);
     if(meta.downloadFirst){
       primary.type='button';
       primary.addEventListener('click',()=>installScript(url,name));
