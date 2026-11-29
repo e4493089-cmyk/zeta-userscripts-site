@@ -164,43 +164,55 @@ body{background:#fff;color:var(--ink);font-size:15px;line-height:1.7}
   .maker-layout{grid-template-columns:minmax(0,1fr)}.preview-card{position:static;order:1}.maker-controls{order:2}
 }
 @media(max-width:680px){
-  :root{--card-padding:20px}
-  .wrap{width:calc(100% - 36px)}
-  .header-in{min-height:64px;display:flex;gap:14px;padding:0}
-  .brand{font-size:16px;gap:7px}.logo{width:27px;height:27px;font-size:15px}
-  .nav{gap:16px;overflow:visible}.nav a{font-size:13px;padding:6px 0;min-height:40px}.nav .gh{display:none}
-  .hero,.hero.sub-hero,.hero.maker-hero{padding:42px 0 26px}
-  .hero h1,.hero.sub-hero h1,.hero.maker-hero h1{font-size:38px;margin-bottom:12px}
-  .hero p{font-size:15px;line-height:1.75}.hero .home-action{margin-top:22px}
-  .home-hero{padding-bottom:42px}.section{padding:22px 0 40px}.update-section{padding-top:0}
-  .section-head h2{font-size:25px}.section-head p{font-size:13px}
+  :root{--card-padding:16px}
+  .wrap{width:calc(100% - 56px);max-width:480px}
+  .header-in{min-height:56px;display:flex;gap:12px;padding:0}
+  .brand{font-size:15px;gap:6px}.logo{width:24px;height:24px;font-size:13px;border-radius:6px}
+  .nav{gap:14px;overflow:visible}.nav a{font-size:12px;padding:6px 0;min-height:40px}.nav .gh{display:none}
+  .hero,.hero.sub-hero,.hero.maker-hero{padding:36px 0 20px}
+  .hero h1,.hero.sub-hero h1,.hero.maker-hero h1{font-size:29px;margin:0;font-weight:700}
+  .hero p{font-size:14px;line-height:1.75}.hero .home-action{margin-top:18px;font-size:12px;min-height:40px}
+  .home-hero{padding-bottom:48px}.section{padding:20px 0 40px}.update-section{padding-top:0}
+  .section-head h2{font-size:21px}.section-head p{font-size:13px}
   .update-section .section-head{padding-bottom:18px}
-  .update-summary{display:flex;gap:14px;padding:20px 0;align-items:center}
+  .update-summary{display:flex;gap:14px;padding:21px 0;align-items:center}
   .update-summary-main{display:block}
-  .update-summary h3{font-size:17px;margin-bottom:6px}
-  .update-summary p{font-size:14px}
-  .update-tags{margin-top:8px}
+  .update-summary h3{font-size:15px;margin-bottom:6px}
+  .update-summary p{font-size:13px;line-height:1.7}
+  .update-tags{margin-top:7px}.update-tags span:not(.update-chevron){font-size:11px}
   .update-toggle,.update-card[open] .update-toggle{display:inline-flex;font-size:0;min-height:36px;flex:0 0 14px}
   .update-toggle::after,.update-card[open] .update-toggle::after{flex:none}
   .update-chevron{display:none}
   .update-body{padding:0 0 18px}.update-group{padding:16px 0}.update-group ul{font-size:13px;line-height:1.8}
-  .platform-mount{margin-top:24px}.platform-card,.platform-fallback{padding:18px}
-  .platform-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-  .platform-current strong{font-size:17px}.manager-link{font-size:12px;min-height:40px;padding:8px 11px;margin:0}
-  .platform-switch{display:flex;flex-wrap:wrap;gap:6px}.platform-switch button{font-size:12px;min-height:40px;flex:1 1 auto;padding:8px 10px}
-  .platform-foot{display:flex;gap:6px 12px;font-size:11px}.platform-foot span{display:inline}
-  .install-layout{gap:20px}.side{gap:4px}.side a{font-size:13px;min-height:40px}
-  .stack,.route-grid,.book-grid,.tool-grid,.quick-bookmarks{grid-template-columns:minmax(0,1fr);gap:16px}
-  .stack>article.detail{padding:22px;border-radius:11px}.detail{scroll-margin-top:84px}
-  .detail h2{font-size:21px}.detail-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
-  .detail-actions .btn{flex:1 1 120px;width:auto;min-width:0;padding:10px 8px;font-size:13px}
-  .feature-guide{font-size:14px;margin-top:16px}
-  #guide>summary{padding:19px 20px}#guide>summary h2{font-size:19px}
-  .install-content{padding:0 20px 20px}
+  .platform-mount{margin-top:22px}.platform-card,.platform-fallback{padding:14px 16px;border-radius:9px}
+  .platform-top{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+  .platform-label{font-size:11px;margin-bottom:2px}
+  .platform-current strong{font-size:14px}.manager-link{font-size:11px;min-height:36px;padding:6px 10px;margin:0}
+  .platform-switch{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px;padding-top:12px}.platform-switch button{font-size:11px;min-height:36px;flex:0 1 auto;padding:6px 9px}
+  .platform-foot{display:flex;gap:4px 8px;font-size:11px;margin-top:9px}.platform-foot span{display:inline}
+  .install-layout{gap:22px}.side{gap:3px;padding-bottom:6px}.side a{font-size:12px;min-height:38px;padding:5px 8px}
+  .stack,.route-grid,.book-grid,.tool-grid,.quick-bookmarks{grid-template-columns:minmax(0,1fr);gap:22px}
+  .stack>article.detail{padding:17px 16px 9px;border-radius:9px;background:#f6f6f6}.detail{scroll-margin-top:76px}
+  .stack>article .section-label{display:none}
+  .detail h2{font-size:17px;line-height:1.4;margin:0;letter-spacing:-.025em}
+  .detail-desc{font-size:13px;line-height:1.65;margin-top:7px}
+  .detail-actions{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+  .detail-actions .btn{flex:0 1 auto;width:auto;min-width:0;min-height:40px;padding:7px 10px;font-size:12px}
+  .feature-guide{font-size:13px;margin-top:10px}
+  .feature-guide summary{min-height:40px;font-size:12px;padding:7px 0;font-weight:500}
+  .feature-guide summary::after{font-size:15px}
+  .feature-guide h3,.feature-guide li b{font-size:13px}
+  .notice,.notice.yellow,.notice.blue{font-size:13px;padding:12px}
+  #guide>summary{padding:15px 16px}#guide>summary h2{font-size:16px}
+  .install-content{padding:0 16px 16px}
   #guide .ios-install-head{gap:12px}
   #guide .ios-install-steps>li{gap:10px;padding:15px 0}
   #guide .ios-install-download{align-self:flex-start}
   .footer{padding:24px 0 max(28px,env(safe-area-inset-bottom))}
   .footer-in{display:flex;gap:8px}
+}
+@media(max-width:360px){
+  .wrap{width:calc(100% - 40px)}
+  .header-in{gap:8px}.nav{gap:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.toast{transition:none}}
