@@ -162,7 +162,7 @@ function installScript(url,name){
 
 function renderScriptActions(root=document){
   root.querySelectorAll('[data-script-actions]').forEach(box=>{
-    const url=box.dataset.scriptUrl;
+    const url=getPlatform()==='ios'&&box.dataset.scriptIosUrl?box.dataset.scriptIosUrl:box.dataset.scriptUrl;
     const name=box.dataset.scriptName||'스크립트';
     const compact=box.dataset.compact==='1';
     const meta=platformInstallMeta();
