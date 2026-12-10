@@ -244,3 +244,8 @@ button,input,textarea,select{font-family:inherit}
   .detail-actions .btn{--button-inset:7px}
   .manager-link,.platform-switch button{--button-inset:6px}
 }
+
+/* ZeroBook beta marker, positioned like a trademark rather than a pill. */
+.zb-beta-name{display:inline-block;white-space:nowrap;line-height:inherit}
+.zb-beta{display:inline;font-size:.55em;font-weight:700;letter-spacing:.035em;line-height:0;vertical-align:super;margin-inline-start:2px;color:inherit;opacity:.75}
+.nav .zb-beta,.side .zb-beta,.footer .zb-beta,.home-action .zb-beta{font-size:.65em}
