@@ -7,29 +7,43 @@
 <div class="update-list" id="update-list" role="region" aria-label="업데이트 내역" tabindex="-1">
 
 <details class="update-card">
-<summary class="update-summary"><div class="update-summary-main"><h3>2026.12.10</h3><p>제로북 대규모 개편 · 캐릭터별 프로필 설정 · iOS 로더 지원</p><div class="update-tags"><span>제로북</span><span>테마 스튜디오</span><span>iOS</span><span>호환성</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
+<summary class="update-summary"><div class="update-summary-main"><h3>2026.12.10</h3><p>제로북 대규모 개편 · 복사·검색·저장 연동 개선 · 캡처 이름 가리기</p><div class="update-tags"><span>제로북</span><span>테마 스튜디오</span><span>캡처</span><span>대화 검색</span><span>대화 저장</span><span>iOS</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
 <div class="update-body">
-<section class="update-group"><h4>제로북 · v1.8.44</h4><ul>
+<section class="update-group"><h4>제로북 · v1.8.75</h4><ul>
 <li>홈·서사·기억·인물·세계관·로어북·유저노트·주입 기록·설정으로 메뉴 개편. 자체 대화 수집, API 자동 요약 및 TXT·JSON 수동 요약 지원</li>
 <li>기억 카드 일괄 관리·유사 기억 병합·변경 전후 비교·보관 및 복원, 대체된 과거 기억 관리</li>
-<li>핵심 서사 타임라인·날짜별 에피소드·미해결 떡밥·줄거리 복습, 날짜·장소 전환 시 조기 요약 지원</li>
-<li>인물 관계도와 인지 정보 세분화, 장소·조직·물품·현재 상태를 독립 화면에서 관리</li>
-<li>로어북 필수·제외 키워드, 전체 일치, 최근 장면 검색, 유지·재발동 대기 및 중요도 설정 추가</li>
-<li>주입 기록에서 선정·제외 이유와 실제 주입 원문 확인, 기본 요약 프리셋 6종 제공</li>
-<li>대화 파일 가져오기·내보내기, 방별 기억 복사, 유저노트·상태창, 선택형 의미검색·개인 클라우드 백업 및 오류 진단 지원</li>
-</ul><p><a href="zerobook.html">설치 및 사용 안내</a></p></section>
-<section class="update-group"><h4>제타 테마 스튜디오 · v1.1.52 / 카카오톡 테마 · v3.50.115</h4><ul>
-<li>테마 스튜디오: 대화방 내 캐릭터마다 다른 프로필 이미지를 로컬에서 지정하고 에피소드 미리보기에도 테마 적용</li>
-<li>테마 스튜디오: OOC 보관함을 빠른 복사용 클립보드로 개편하고 기존 기록 유지</li>
-<li>프로필 선택창·팝업·대화 수정·캡처 화면의 테마 적용 및 가독성 개선</li>
+<li>핵심 서사 타임라인·날짜별 에피소드·미해결 떡밥·줄거리 복습, 인물 관계도·인지 정보·장소·조직·물품·현재 상태의 독립 관리</li>
+<li>로어북 필수·제외 키워드, 최근 장면 검색, 유지·재발동 대기, 중요도 설정 및 이름을 제외한 키워드 생성 개선</li>
+<li>방별 주입 용량 설정, 상단 주입량 표시 및 최근 30개 주입 기록 타임라인 추가. 선정된 기억과 실제 주입 내용을 확인할 수 있도록 개선</li>
+<li>상단 상태창 양식 사용자 지정, 자동 요약 설정 통합, 기본 요약 프리셋 6종 및 자동 요약 일시 중지·API 처리 보강</li>
+<li>대화 파일 가져오기·내보내기, 방별 기억 복사, 선택형 의미검색·개인 클라우드 백업 및 오류 진단 지원</li>
+<li>웹에서 메시지를 복사할 때 제로북이 주입한 유저노트·기억·자동 상태창 지침을 제외하도록 개선</li>
+</ul><p>주입 내용은 실제 대화 데이터에 저장되고 웹에서는 제로북이 숨기는 방식입니다. 제로북이 적용되지 않는 공식 앱이나 브라우저에서는 주입 내용이 표시될 수 있습니다.</p><p><a href="zerobook.html">설치 및 사용 안내</a></p></section>
+<section class="update-group"><h4>대화 검색 · v0.3.16 / iOS v1.0.6</h4><ul>
+<li>새 대화 색인과 기존 검색 기록을 불러올 때 제로북 주입 내용을 제외하도록 개선. 검색 결과와 색인 TXT 저장에도 적용</li>
+<li>iOS에서 검색 색인을 바깥 페이지에 저장하고 채팅 프레임과 연결하는 방식으로 변경. 방 전환·대화 수집·검색 위치 이동 호환성 보강</li>
+</ul></section>
+<section class="update-group"><h4>대화 전체 저장 · v0.3.27 / iOS v1.0.3</h4><ul>
+<li>내보내기 버튼과 선택창을 채팅 프레임 바깥으로 이동해 상단바에 가려지지 않도록 개선</li>
+<li>책갈피 구간 MD·TXT 저장 시 제로북 주입 내용을 제외. 일반 대화와 직접 작성한 OOC는 유지</li>
+</ul></section>
+<section class="update-group"><h4>캡처 이름 가리기 · v0.2.32</h4><ul>
+<li>가릴 이름을 여러 개 직접 등록·삭제하고 이름별로 다른 색상의 가림 표시 적용. 세 글자 한글 이름의 두 글자 이름도 함께 가림</li>
+<li>상단 눈 모양 버튼으로 이름 설정을 열도록 변경하고 캡처 미리보기 저장·공유 버튼과 겹치지 않도록 위치 조정</li>
+<li>iOS 수동 이름 설정 보강 및 일반 대화 중 불필요한 감시·진단 제거</li>
+</ul></section>
+<section class="update-group"><h4>제타 테마 스튜디오 · v1.1.55 / 카카오톡 테마 · v3.50.117</h4><ul>
+<li>캐릭터마다 다른 프로필 이미지를 로컬에서 지정하고 에피소드 미리보기에도 테마 적용</li>
+<li>OOC 보관함을 빠른 복사용 클립보드로 개편하고 기존 기록 유지</li>
+<li>설정 팝업과 프로필 선택창 위치 보정, 캡처 상단바의 배경·글자색 및 숨겨진 헤더가 캡처 메뉴를 가리는 문제 개선</li>
 <li>제로북 상단 버튼과의 호환성 및 새 채팅 프레임 구조 대응</li>
 </ul></section>
 <section class="update-group"><h4>iOS 설치 및 스크립트 호환성</h4><ul>
 <li>카카오톡 테마·테마 스튜디오·Room Manager·대화 검색·대화 전체 저장·전체화면·캡처 이름 가리기·캡처 OOC 제거의 iOS 전용 로더 설치 지원</li>
+<li>제로북 iOS 로더 v1.1.2: Userscripts의 격리 실행 환경에서 페이지 연결 및 스타일 적용 보강, 전용 설치·문제 해결 안내 제공</li>
 <li>테마 스튜디오 iOS 로더 v1.0.4: 마지막으로 정상 초기화된 테마 코드를 저장하여 원격 다운로드 실패에 대비</li>
 <li>제타 채팅 프레임의 숫자 버전 변경에 대응하고 늦게 로드되는 프레임의 초기화 보강</li>
-<li>제로북 iOS 호환 로더 및 전용 설치·사용 안내 제공</li>
-</ul></section>
+</ul><p>스크립트와 iOS 로더를 최신 버전으로 업데이트한 뒤 제타를 새로고침해 주세요.</p></section>
 </div></details>
 
 <details class="update-card">
