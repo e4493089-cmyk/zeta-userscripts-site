@@ -119,7 +119,7 @@
         await launch(index);
         ok++;
       }
-      const embedded = document.querySelector('iframe[src^="https://frame.pingpong.ai/v1/index.html"]');
+      const embedded = [...document.querySelectorAll('iframe')].find(f=>{try{const u=new URL(f.src,location.href);return u.origin==='https://frame.pingpong.ai'&&/^\/v\d+\/index\.html$/.test(u.pathname);}catch(_){return false;}});
       msg.textContent = embedded
         ? ok + '개 도구를 바깥 페이지에서 실행했어요. 채팅 프레임 내부 적용은 확인되지 않았어요.'
         : ok + '개 도구 실행 완료';
