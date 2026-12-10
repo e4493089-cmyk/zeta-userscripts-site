@@ -227,3 +227,20 @@ button,input,textarea,select{font-family:inherit}
   .header-in{gap:8px}.nav{gap:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.toast{transition:none}}
+
+/* Consistent button label alignment, including native buttons and install links. */
+.btn,.manager-link,.platform-switch button,.update-pagination button,#guide .ios-install-download{
+  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+  text-align:center;vertical-align:middle;line-height:1.35;
+  font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  padding-block:calc(var(--button-inset, 8px) + 1px) calc(var(--button-inset, 8px) - 1px);
+}
+.btn{--button-inset:10px}
+.btn-sm,.zb-actions .btn,.zb-next .btn{--button-inset:8px}
+.manager-link,#guide .ios-install-download{--button-inset:9px}
+.update-pagination button{--button-inset:0px;padding-block:1px 0}
+.sheet-close{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding:0}
+@media(max-width:600px){
+  .detail-actions .btn{--button-inset:7px}
+  .manager-link,.platform-switch button{--button-inset:6px}
+}
