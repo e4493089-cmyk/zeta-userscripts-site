@@ -1,7 +1,7 @@
 (() => {
   "use strict";
-  const source="https://raw.githubusercontent.com/e4493089-cmyk/zeta-memory-userscript/main/zerobook.user.js";
-  document.querySelectorAll("[data-zb-download]").forEach(button=>button.addEventListener("click",()=>downloadScript(source,"제로북")));
+  const source="https://raw.githubusercontent.com/e4493089-cmyk/zeta-memory-userscript/main/zerobook-ios-loader.user.js";
+  document.querySelectorAll("[data-zb-download]").forEach(button=>button.addEventListener("click",()=>downloadScript(source,"제로북 iOS 로더")));
   document.querySelectorAll("[data-zb-copy]").forEach(button=>button.addEventListener("click",()=>{const node=document.getElementById(button.dataset.zbCopy);if(node)copyText(node.textContent,"문장을 복사했어요.");}));
   const links=[...document.querySelectorAll(".zb-index a")];
   if("IntersectionObserver" in window){
