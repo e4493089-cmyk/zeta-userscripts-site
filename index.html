@@ -7,6 +7,55 @@
 <div class="update-list" id="update-list" role="region" aria-label="업데이트 내역" tabindex="-1">
 
 <details class="update-card">
+<summary class="update-summary"><div class="update-summary-main"><h3>2026.12.10</h3><p>제로북 대규모 개편 · 캐릭터별 프로필 설정 · iOS 로더 지원</p><div class="update-tags"><span>제로북</span><span>테마 스튜디오</span><span>iOS</span><span>호환성</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
+<div class="update-body">
+<section class="update-group"><h4>제로북 · v1.8.24</h4><ul>
+<li>장기기억 도구를 제로북으로 개편. 자체 대화 수집, API 자동 요약 및 TXT·JSON을 활용한 수동 요약 지원</li>
+<li>누적 서사·분류별 기억 노트·키워드 로어북을 분리 관리하고 관련 기억을 선택하여 주입</li>
+<li>기억 카드 일괄 선택·수정·삭제, 유사 기억 검토 및 병합, AI 변경 전후 비교·선택 반영, 분류별 요약 지침과 프리셋 추가</li>
+<li>핵심 서사 타임라인, 날짜별 에피소드, 인물 관계 및 인물별 인지 정보 관리, 기억 변경 이력 복원 지원</li>
+<li>TXT·MD·대화 JSON 파일의 API 자동 분류 및 다른 대화방의 기억 복사 지원</li>
+<li>최대 3,000자 유저노트, 상단 턴 번호 또는 하단 상태창 선택, 다인챗 화자 자동 감지 및 방별 표시 이름 설정 지원</li>
+<li>선택형 암호화 저장, Gemini 의미검색 및 직접 구축하는 개인 Drive/R2 백업 지원</li>
+<li>요약 진행 단계·결과 확인과 사용자 동의 기반 오류 진단·제보 개선</li>
+<li>자동 주입은 실험 기능이며 iOS 및 서버 연동은 실기기 검증 중. <a href="zerobook.html">설치 및 사용 안내</a></li>
+</ul></section>
+<section class="update-group"><h4>제타 테마 스튜디오 · v1.1.52 / 카카오톡 테마 · v3.50.115</h4><ul>
+<li>테마 스튜디오: 대화방 내 캐릭터마다 다른 프로필 이미지를 로컬에서 지정하고 에피소드 미리보기에도 테마 적용</li>
+<li>테마 스튜디오: OOC 보관함을 빠른 복사용 클립보드로 개편하고 기존 기록 유지</li>
+<li>프로필 선택창·팝업·대화 수정·캡처 화면의 테마 적용 및 가독성 개선</li>
+<li>제로북 상단 버튼과의 호환성 및 새 채팅 프레임 구조 대응</li>
+</ul></section>
+<section class="update-group"><h4>iOS 설치 및 스크립트 호환성</h4><ul>
+<li>카카오톡 테마·테마 스튜디오·Room Manager·대화 검색·대화 전체 저장·전체화면·캡처 이름 가리기·캡처 OOC 제거의 iOS 전용 로더 설치 지원</li>
+<li>테마 스튜디오 iOS 로더 v1.0.4: 마지막으로 정상 초기화된 테마 코드를 저장하여 원격 다운로드 실패에 대비</li>
+<li>제타 채팅 프레임의 숫자 버전 변경에 대응하고 늦게 로드되는 프레임의 초기화 보강</li>
+<li>제로북은 별도 로더 없이 원본 스크립트 설치. 사이트에 제로북 전용 설치·사용 안내 추가</li>
+</ul></section>
+</div></details>
+
+<details class="update-card">
+<summary class="update-summary"><div class="update-summary-main"><h3>2026.12.08</h3><p>테마 스튜디오 프로필 및 팝업 개선 · Room Manager 변경</p><div class="update-tags"><span>테마 스튜디오</span><span>Room Manager</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
+<div class="update-body">
+<section class="update-group"><h4>제타 테마 스튜디오 / Room Manager</h4><ul>
+<li>프로필 이미지 크기와 둥글기 설정을 독립적으로 적용하고 대화 시작 전 프로필 선택창에 채팅 프로필 설정이 잘못 적용되는 문제 수정</li>
+<li>대화 삭제 확인창과 삭제 모드 상단바, 팝업 표시 문제 개선</li>
+<li>Room Manager의 채팅 사이드바 별명 행 제거. 대화방 목록의 별명은 유지</li>
+</ul></section>
+</div></details>
+
+<details class="update-card">
+<summary class="update-summary"><div class="update-summary-main"><h3>2026.12.02</h3><p>공개 스크립트 안정성 개선 · 방별 데이터 관리 보강</p><div class="update-tags"><span>테마</span><span>Room Manager</span><span>대화 검색</span><span>대화 저장</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
+<div class="update-body">
+<section class="update-group"><h4>공개 스크립트 안정성</h4><ul>
+<li>테마의 이미지·프로필·프리셋 저장 처리를 분리하고 복원 전 데이터 검증 강화</li>
+<li>Room Manager의 별명·캐시·백업·수집 처리를 분리하고 수동 저장 시 수집 중인 데이터 보존</li>
+<li>대화 검색의 색인 범위를 현재 방으로 제한하고 대화 전체 저장이 화면 이동과 섞이지 않도록 개선</li>
+<li>카카오톡 테마·전체화면·캡처 관련 스크립트의 기능 간 간섭을 줄이고 로컬 설정 보존 강화</li>
+</ul></section>
+</div></details>
+
+<details class="update-card">
 <summary class="update-summary"><div class="update-summary-main"><h3>2026.11.29</h3><p>제타 테마 스튜디오 공개 · 사이트 개편 · 카카오톡 테마 오류 제보 제거</p><div class="update-tags"><span>테마 스튜디오</span><span>테마</span><span>사이트</span><i class="update-chevron" aria-hidden="true"></i></div></div><span class="update-toggle">자세히 보기</span></summary>
 <div class="update-body">
 <section class="update-group"><h4>제타 테마 스튜디오 · v1.1.24</h4><ul>
