@@ -55,7 +55,7 @@ function platformInstallMeta(platform=getPlatform()){
     return {
       manager:'Userscripts',
       managerUrl:ZETA.userscripts,
-      primary:'.user.js 다운로드',
+      primary:'iOS 로더 다운로드',
       downloadFirst:true,
       badge:'Safari · Userscripts 사용',
       summary:'iPhone/iPad는 Safari + Userscripts를 사용하세요. 받은 .user.js 파일을 앱에 지정된 폴더에 넣고, Safari 확장의 기타 웹사이트 권한을 허용합니다.',
@@ -64,7 +64,7 @@ function platformInstallMeta(platform=getPlatform()){
         '웹사이트 접근 권한의 “기타 웹사이트”를 “허용”으로 바꾸고, 제타가 별도 목록에 있으면 함께 허용합니다.',
         '이 사이트에서 받은 .user.js 파일을 파일 앱에서 Userscripts에 지정된 폴더로 이동합니다. 다운로드 폴더에만 두면 적용되지 않습니다.',
         'Safari로 제타를 열고 확장 프로그램 → Userscripts에서 해당 스크립트가 켜져 있는지 확인합니다.',
-        'Stay에서 같은 스크립트를 쓰고 있었다면 꺼서 중복 실행을 막고, 제타를 새로고침합니다.']
+        '기존 일반판 또는 Stay의 동일 스크립트는 꺼서 중복 실행을 막고, 제타를 새로고침합니다.']
     };
   }
   return {
@@ -189,6 +189,13 @@ function renderScriptActions(root=document){
       secondary.addEventListener('click',()=>copyText(url,`${name} 링크를 복사했어요.`));
     }
     box.appendChild(secondary);
+    if(meta.downloadFirst&&box.dataset.scriptIosUrl&&box.dataset.scriptUrl!==url){
+      const original=document.createElement('button');
+      original.type='button';original.className=`btn btn-light${compact?' btn-sm':''}`;
+      original.textContent='원본 설치 (대체)';original.title='로더가 작동하지 않을 때만 사용하세요. 같은 기능의 로더와 동시에 켜지 마세요.';
+      original.addEventListener('click',()=>downloadScript(box.dataset.scriptUrl,name+' 원본'));
+      box.appendChild(original);
+    }
     syncScriptVersion(box,url);
   });
 }
