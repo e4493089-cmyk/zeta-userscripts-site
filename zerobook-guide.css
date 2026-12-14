@@ -3,7 +3,7 @@
 .zb-guide .sub-hero{padding-bottom:28px}
 .zb-kicker,.zb-step-label{display:block;font-size:11px;letter-spacing:.08em;font-weight:700;color:var(--zb-muted);margin-bottom:8px}
 .zb-lead{max-width:680px;color:var(--sub);font-size:16px;margin:12px 0 20px;line-height:1.7;word-break:keep-all}
-.zb-small{font-size:12px!important;color:var(--zb-muted);line-height:1.7}
+.zb-small{font-size:13px!important;color:var(--zb-muted);line-height:1.7}
 .zb-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0}
 .zb-actions .btn,.zb-next .btn{min-height:44px;padding:9px 14px;font-size:14px}
 .zb-layout{display:grid;grid-template-columns:184px minmax(0,1fr);gap:36px;align-items:start;padding-bottom:60px}
@@ -107,7 +107,10 @@
  .zb-toc>summary{padding:5px 5px 8px}
  .zb-toc[open] .zb-toc-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding-top:6px}
  .zb-index nav+nav{margin:0;padding:0;border-top:0}
- .zb-index a{font-size:13px;padding:7px 5px}
+ .zb-index a{font-size:14px;padding:9px 5px;min-height:44px}
+ .zb-guide .hero .zb-lead{font-size:16px;margin:12px 0 18px;line-height:1.7}
+ .zb-content p,.zb-content li,.zb-menu-grid span{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+ .zb-menu-grid span{font-size:14px}
  .zb-feature,.zb-device,.zb-subsection{scroll-margin-top:76px}
 }
 @media(max-width:540px){
@@ -124,6 +127,7 @@
  .zb-demo-header{flex-wrap:wrap}
  .zb-steps>li{padding-left:28px}
 }
+@media(max-width:360px){.zb-menu-grid{grid-template-columns:1fr}}
 @media print{
  .zb-index,.zb-guide .header,.zb-guide .footer,.zb-guide .zb-actions{display:none}
  .zb-layout{display:block}
