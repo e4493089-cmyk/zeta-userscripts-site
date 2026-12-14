@@ -73,6 +73,11 @@ button,input,textarea,select{font-family:inherit}
 .update-body{padding:0 0 24px 164px;border:0;min-width:0;white-space:normal;overflow-wrap:anywhere}
 .update-group{padding:18px 0;border-color:var(--line);min-width:0}
 .update-group h4{font-size:15px;font-weight:700;margin-bottom:10px;white-space:normal;overflow-wrap:anywhere}
+.update-group .update-version-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.update-group .update-heading-item{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px;min-width:0;max-width:100%}
+.update-group .update-version{font-size:11px;font-weight:400;line-height:1.6;color:#929292;letter-spacing:0;white-space:nowrap}
+.update-group .update-version-list{display:flex;flex-wrap:wrap;gap:4px 13px;margin:-3px 0 12px;color:#777;font-size:12px;font-weight:400;line-height:1.6}
+
 .update-group ul{font-size:14px;line-height:1.8;color:#525252;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 .update-group li{min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 .update-group li+li{margin-top:7px}
