@@ -285,3 +285,25 @@ button,input,textarea,select{font-family:inherit}
 .zb-beta-name{display:inline-block;white-space:nowrap;line-height:inherit}
 .zb-beta{display:inline;font-size:.55em;font-weight:700;letter-spacing:.035em;line-height:0;vertical-align:super;margin-inline-start:2px;color:inherit;opacity:.75}
 .nav .zb-beta,.side .zb-beta,.footer .zb-beta,.home-action .zb-beta{font-size:.65em}
+
+@media(max-width:680px){
+ .header .header-in{flex-wrap:wrap;gap:0 10px;padding:5px 0;height:auto}
+ .header .nav{flex-wrap:wrap;gap:0 12px}
+ .header .nav a{white-space:nowrap}
+}
+@media(max-width:480px){
+ .header .header-in .nav{width:100%;justify-content:space-between;gap:0 4px}
+ .header .header-in .nav a{font-size:13px}
+}
+#faq .faq-page{max-width:830px;margin:28px auto 60px;overflow-wrap:anywhere}
+#faq h1{font-size:clamp(25px,4vw,36px);margin:0 0 20px}
+#faq [hidden]{display:none!important}
+#faq input{box-sizing:border-box;width:100%;font:inherit;font-size:16px;padding:14px;border:1px solid #bbc7cd;border-radius:12px;background:white;color:#182127}
+#faq-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+#faq-controls button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #dfe5e8;border-radius:22px;padding:9px 13px;background:white;color:#384753}
+#faq-tabs button[aria-pressed=true]{background:#243642;color:white;border-color:#243642}
+#faq [role=status]{color:#53626c;font-size:14px;margin:16px 0}
+#faq .faq-page h3,#faq details{scroll-margin-top:120px}
+#faq .faq-page h3{margin:28px 0 12px}
+#faq details>div{padding:0 16px 14px}
+#faq summary{word-break:keep-all;overflow-wrap:anywhere}
