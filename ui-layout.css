@@ -314,3 +314,10 @@ button,input,textarea,select{font-family:inherit}
   .update-pagination{gap:5px;margin:14px 0 2px}
   .update-pagination button{min-width:34px;min-height:36px;height:36px;padding-inline:8px;font-size:12px;border-radius:6px}
 }
+
+/* Keep notes and links above the divider for the next release. */
+.update-body > .update-group{border-bottom:0;padding-bottom:0}
+.update-body > .update-group ~ .update-group{border-top:1px solid var(--line);margin-top:18px}
+@media(max-width:680px){
+  .update-body > .update-group ~ .update-group{margin-top:16px}
+}
