@@ -305,5 +305,7 @@ button,input,textarea,select{font-family:inherit}
 #faq [role=status]{color:#53626c;font-size:14px;margin:16px 0}
 #faq .faq-page h3,#faq details{scroll-margin-top:120px}
 #faq .faq-page h3{margin:28px 0 12px}
-#faq details>div{padding:0 16px 14px}
+#faq details>div{padding:16px}
+#faq details>div>:first-child{margin-top:0}
+#faq details>div>:last-child{margin-bottom:0}
 #faq summary{word-break:keep-all;overflow-wrap:anywhere}
