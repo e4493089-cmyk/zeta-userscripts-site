@@ -14,10 +14,10 @@
     }
     const title=el.querySelector('summary').textContent;
     const product=['qa-studio','qa-mask','qa-ooc'].indexOf(heading.id);
-    const tags=[0, product<0?2:product+3];
+    const tags=[0, heading.id==='qa-tools'?8:product<0?2:product+3];
     if(heading.id==='qa-install'||/설치|업데이트|앱에서 옮기/.test(title))tags.push(1);
     if(heading.id==='qa-ios'||/아이폰|iOS|Safari/.test(title))tags.push(6);
-    if(/안 |못 |없|오류|실패|멈|늦|거절|떠요|이상|사라|겹쳐|반복|달라|코드만|그대로|0턴|빠지/.test(title))tags.push(7);
+    if(/안 |못 |없|오류|실패|실행되지|멈|늦|거절|떠요|이상|사라|겹쳐|반복|달라|코드만|그대로|0턴|빠지/.test(title))tags.push(7);
     const key=clean(heading.textContent+' '+tabs[tags[1]].textContent+' '+el.textContent);
     rows.push({el,heading,tags,key});
   }
