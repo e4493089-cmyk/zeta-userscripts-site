@@ -321,3 +321,6 @@ button,input,textarea,select{font-family:inherit}
 @media(max-width:680px){
   .update-body > .update-group ~ .update-group{margin-top:16px}
 }
+
+.update-body > .update-link-row:last-child{margin-top:8px}
+.update-body:has(> .update-link-row:last-child){padding-bottom:12px}
